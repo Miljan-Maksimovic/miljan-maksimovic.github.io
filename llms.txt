@@ -25,7 +25,10 @@ Not a fit: brands without a working ad yet, media buying, button colour tests, p
 - [Home](https://miljan-maksimovic.github.io/): the offer, the Seam Method, the promise, the first 30 days, fit and FAQ
 - [Sample Lost-Click Map](https://miljan-maksimovic.github.io/sample-map/): a complete free map done on a public brand as labelled spec work
 - [Test calculator](https://miljan-maksimovic.github.io/calculator/): purchases, visitors and weeks a split test needs at a given traffic level
+- [Terms, refunds and privacy](https://miljan-maksimovic.github.io/policies/): the company, billing, refunds, cancellation and privacy
 
 ## Contact
 
 - X: https://x.com/miljan_shopify (send the ad and the page it lands on)
+- Email: miljan.maksimovic71@gmail.com
+- Company: Nine Fathom Commerce LLC, 30 N Gould St, Ste R, Sheridan, WY 82801, United States

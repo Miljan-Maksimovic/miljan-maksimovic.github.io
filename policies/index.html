@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://miljan-maksimovic.github.io/policies/">
+  <meta name="description" content="Who you deal with, how billing, refunds and cancellation work, and what this site collects. Nine Fathom Commerce LLC.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://miljan-maksimovic.github.io/policies/">
+  <meta property="og:title" content="Terms, refunds and privacy">
+  <meta property="og:description" content="Who you deal with, how billing, refunds and cancellation work, and what this site collects.">
+  <meta property="og:image" content="https://miljan-maksimovic.github.io/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@miljan_shopify">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta name="color-scheme" content="light only">
+  <meta name="theme-color" content="#f7f5f0">
+  <title>Terms, refunds and privacy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light only;
+      --paper: #f7f5f0;
+      --surface: #fffefa;
+      --wash: #eeece6;
+      --ink: #262c29;
+      --body: #4d534e;
+      --muted: #6d726b;
+      --line: #d9dcd2;
+      --accent: #b94030;
+      --display: "Bricolage Grotesque", sans-serif;
+      --text: "DM Sans", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--body);
+      font-family: var(--text);
+      font-size: 17px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .container {
+      width: calc(100% - 40px);
+      max-width: 1160px;
+      margin-inline: auto;
+    }
+
+    .site-header { border-bottom: 1px solid var(--line); }
+
+    .header-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-block: 16px 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      gap: 9px;
+      min-height: 28px;
+      color: var(--ink);
+      font-family: var(--display);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.8px;
+      line-height: 1.2;
+      text-decoration: none;
+    }
+
+    .brand::before {
+      content: "";
+      flex: 0 0 7px;
+      height: 19px;
+      background: var(--accent);
+      transform: skewX(-18deg);
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .back-link:hover { color: var(--accent); }
+
+    .icon {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .header-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 11px 15px;
+      border-radius: 6px;
+      background: var(--ink);
+      color: var(--surface);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .header-button:hover { background: var(--body); }
+
+    .intro { padding-block: 34px 10px; }
+
+    .eyebrow {
+      margin: 0 0 16px;
+      padding-left: 12px;
+      border-left: 2px solid var(--accent);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      line-height: 1.6;
+      text-transform: uppercase;
+    }
+
+    h1, h2 {
+      color: var(--ink);
+      font-family: var(--display);
+      font-weight: 600;
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      font-size: clamp(38px, 10.75vw, 60px);
+      letter-spacing: -0.055em;
+      line-height: 1.06;
+      text-wrap: balance;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 26px;
+      letter-spacing: -0.04em;
+      line-height: 1.15;
+    }
+
+    .intro-text { max-width: 730px; margin: 0; }
+
+    .policy {
+      max-width: 760px;
+      padding-block: 30px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .policy:last-of-type { border-bottom: 0; }
+    .policy p { margin: 0 0 14px; }
+    .policy ul { margin: 0 0 14px; padding-left: 20px; }
+    .policy li { margin-bottom: 8px; }
+    .policy strong { color: var(--ink); }
+
+    .contact-card {
+      max-width: 760px;
+      margin-top: 8px;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--wash);
+    }
+
+    .contact-card p { margin: 0 0 6px; }
+    .contact-card p:last-child { margin: 0; }
+
+    .site-footer {
+      margin-top: 48px;
+      padding-block: 24px 30px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.65;
+    }
+
+    .site-footer p { margin: 0; }
+
+    @media (min-width: 640px) {
+      .header-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 80px;
+        padding-block: 12px;
+      }
+
+      .brand { align-self: auto; }
+      .header-nav { gap: 26px; }
+      .intro { padding-block: 52px 14px; }
+      .intro-text { font-size: 18px; }
+      h2 { font-size: 30px; }
+      .contact-card { padding: 28px; }
+    }
+
+    @media (min-width: 700px) {
+      .container { width: calc(100% - 80px); }
+    }
+
+    @media (min-width: 960px) {
+      .site-footer { margin-top: 64px; }
+    }
+
+    @media (min-width: 1200px) {
+      .container { width: calc(100% - 120px); }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../">Miljan Maksimovic</a>
+      <nav class="header-nav">
+        <a class="back-link" href="../">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+          Back to the site
+        </a>
+        <a class="header-button" href="https://x.com/miljan_shopify">Get a free first screen</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">Policies</p>
+      <h1 id="page-title">Terms, refunds and privacy</h1>
+      <p class="intro-text">Who you're dealing with, how billing, refunds and cancellation work, and what this site collects. Last updated 2 December 2026.</p>
+    </section>
+
+    <section class="policy" aria-labelledby="who">
+      <h2 id="who">Who you're dealing with</h2>
+      <p>This site and the services on it are run by <strong>Nine Fathom Commerce LLC</strong>, a Wyoming limited liability company owned and run by Miljan Maksimovic. We build and test landing pages and product pages for ecommerce brands.</p>
+      <div class="contact-card">
+        <p><strong>Nine Fathom Commerce LLC</strong></p>
+        <p>30 N Gould St, Ste R, Sheridan, WY 82801, United States</p>
+        <p>Email: <a href="mailto:miljan.maksimovic71@gmail.com">miljan.maksimovic71@gmail.com</a></p>
+        <p>X: <a href="https://x.com/miljan_shopify">@miljan_shopify</a></p>
+      </div>
+    </section>
+
+    <section class="policy" aria-labelledby="services">
+      <h2 id="services">What you can buy</h2>
+      <ul>
+        <li><strong>Free First Screen.</strong> Free. Your ad mapped to the first phone screen it lands on, next to the one I'd build. No payment, nothing to sign.</li>
+        <li><strong>The First Page, $600.</strong> One page built for your top ad, live within 7 days of access, with one round of changes, set up to run against your product page in a random split. The page is yours either way.</li>
+        <li><strong>Monthly programs.</strong> New builds and a test always running, priced on a call once I've seen your numbers. No minimum term.</li>
+      </ul>
+    </section>
+
+    <section class="policy" aria-labelledby="billing">
+      <h2 id="billing">How billing works</h2>
+      <ul>
+        <li>The scope and the price are agreed in writing before any work starts.</li>
+        <li>You're billed by invoice, and work starts once that invoice is paid. The First Page is paid in full up front. Programs are billed monthly in advance.</li>
+        <li>Any fee tied to a test win is written into the agreement before work starts.</li>
+        <li>Invoices can be paid by bank transfer, through Payoneer, or by card when the invoice offers it. Card payments are handled by the payment provider on its own secure page, and your card details never reach us.</li>
+        <li>Pages I build for you are yours once the invoice that covers them is paid.</li>
+      </ul>
+    </section>
+
+    <section class="policy" aria-labelledby="refunds">
+      <h2 id="refunds">Refunds and cancellation</h2>
+      <ul>
+        <li><strong>The First Page:</strong> there's no guarantee on the $600, and it isn't refunded. You keep the page, and if it loses its test you get a written read on why and what I'd test next.</li>
+        <li><strong>Programs:</strong> no minimum term. Either of us can end a program with 30 days' written notice, at any time. The notice period is billed as normal.</li>
+        <li><strong>The Beat-Your-PDP Promise:</strong> if no page or test has beaten your control in a randomized test by the end of month three, month four is free, as long as each test runs to its planned sample and end date, the control stays unchanged while a test runs, access and approvals come back within 48 hours, and the ads named in the plan feed the tests.</li>
+        <li>If something looks wrong on an invoice, email me before you dispute the charge and we'll sort it out.</li>
+      </ul>
+    </section>
+
+    <section class="policy" aria-labelledby="terms">
+      <h2 id="terms">Terms of service</h2>
+      <ul>
+        <li>Nobody honest can promise a lift, and I don't. The only guarantee is the Promise above, on its conditions.</li>
+        <li>Every claim on a page needs a source on the claims sheet. No invented doctors or publications, and nothing that lifts conversion while raising refunds or legal risk.</li>
+        <li>Your data, research and test results stay with your brand. They don't go into other clients' work or into public content without your written permission.</li>
+        <li>We don't work with clients in, or sell services to, Cuba, Iran, North Korea, Syria, or the Crimea, Donetsk and Luhansk regions.</li>
+        <li>Anything specific to your project, such as timelines, the test plan and any fee tied to a win, is in the written agreement, which wins over this page where the two differ.</li>
+      </ul>
+    </section>
+
+    <section class="policy" aria-labelledby="privacy">
+      <h2 id="privacy">Privacy</h2>
+      <ul>
+        <li>This site has no forms, no analytics and no tracking cookies.</li>
+        <li>The test calculator runs in your browser. The numbers you type aren't sent anywhere.</li>
+        <li>The site is hosted on GitHub Pages and loads its fonts from Google Fonts. Both may log your IP address and browser details when they serve the page.</li>
+        <li>When you message or email me, I use what you send (your name, store, ads and any numbers you share) only to reply and to do the work. I don't sell it or share it, except with the tools needed to do the work and the payment provider that processes your invoice.</li>
+        <li>To see or delete what I hold about you, email <a href="mailto:miljan.maksimovic71@gmail.com">miljan.maksimovic71@gmail.com</a>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Nine Fathom Commerce LLC, 30 N Gould St, Ste R, Sheridan, WY 82801, United States. <a href="mailto:miljan.maksimovic71@gmail.com">miljan.maksimovic71@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
